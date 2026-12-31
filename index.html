@@ -243,7 +243,8 @@ a { color: inherit; } button { font: inherit; cursor: pointer; }
   for (const b of document.querySelectorAll('[data-demo]')) b.addEventListener('click', () => { $('demo-nome').textContent = b.dataset.nome; $('quadro').title = `Demonstração: ${b.dataset.nome}`; $('quadro').src = b.dataset.demo; $('demo').showModal(); });
   $('fechar').addEventListener('click', () => $('demo').close());
   $('demo').addEventListener('click', (e) => { if (e.target === $('demo')) $('demo').close(); });
-  $('demo').addEventListener('close', () => $('quadro').removeAttribute('src'));
+  // Só esvazia se continuar fechado: a pessoa pode já ter aberto outro projeto.
+  $('demo').addEventListener('close', () => { if (!$('demo').open) $('quadro').removeAttribute('src'); });
 
   // ---------- Loja do Roblox: mesmas regras de Logica.luau ----------
   const catalogo = [['pocao', 'Poção de vida', 25, 10], ['bota', 'Bota veloz', 150, 1], ['escudo', 'Escudo de madeira', 220, 1], ['chave', 'Chave de baú', 60, 5]].map(([id, nome, preco, limite]) => ({ id, nome, preco, limite }));
