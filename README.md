@@ -1,6 +1,6 @@
 # White Blanc: portfólio
 
-No ar em https://whiteblancdev.github.io
+No ar em https://whiteblancdev.github.io/ryansantoscosta334-collab.github.io/
 
 Site pessoal em HTML, CSS e JavaScript puros, sem dependências. A fachada é desenhada em canvas: cada letra do nome é uma grade de janelas com 7 andares. Clique em uma janela para acender ou apagar.
 
