@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lanches da Praça: bot de atendimento</title>
+  <meta name="description" content="Demonstração de um bot que atende clientes de restaurante e monta o pedido pelo chat.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%230b5a47' d='M1 2h14v9H7l-4 4v-4H1z'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="mesa">
+    <section class="comanda" aria-labelledby="titulo-comanda">
+      <header>
+        <h1 id="titulo-comanda">Lanches da Praça</h1>
+        <p>Comanda da conversa</p>
+      </header>
+      <ul id="itens" class="itens"></ul>
+      <dl class="contas">
+        <div><dt>Subtotal</dt><dd id="subtotal"></dd></div>
+        <div><dt>Entrega</dt><dd id="taxa"></dd></div>
+        <div class="total"><dt>Total</dt><dd id="total"></dd></div>
+      </dl>
+      <label class="simulacao">
+        <input type="checkbox" id="aberto" checked>
+        Simular restaurante aberto
+      </label>
+    </section>
+
+    <section class="chat" aria-label="Conversa com o bot">
+      <div id="mensagens" class="mensagens" role="log" aria-live="polite" tabindex="0"></div>
+      <div class="atalhos" id="atalhos" aria-label="Respostas rápidas"></div>
+      <form id="formulario" class="escrever">
+        <label class="so-leitor" for="campo">Sua mensagem</label>
+        <input id="campo" autocomplete="off" maxlength="200" placeholder="Ex.: 2 x-burguer e 1 coca">
+        <button>Enviar</button>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="src/pagina.js"></script>
+</body>
+</html>

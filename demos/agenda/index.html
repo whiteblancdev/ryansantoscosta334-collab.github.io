@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda inteligente</title>
+<meta name="description" content="Agendamento online para barbearias, salões e clínicas.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%231b2c4f'/><path fill='%23fff' d='M3 4h10v2H3zM3 8h4v4H3zM9 8h4v2H9z'/></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body data-tipo="barbearia">
+<div id="aviso-demo" hidden></div>
+<header class="topo">
+  <div class="faixa">
+    <div><h1 id="nome-negocio">Agenda inteligente</h1><p id="endereco"></p></div>
+    <nav aria-label="Principal"><a href="#reservar">Reservar</a><a href="#minha-reserva">Minha reserva</a><a href="#painel">Painel</a></nav>
+  </div>
+</header>
+<main id="conteudo" class="faixa" tabindex="-1"><p>Carregando...</p></main>
+<dialog id="janela" aria-labelledby="titulo-janela"></dialog>
+<div id="recado" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
