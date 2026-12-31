@@ -1,6 +1,6 @@
-# Portfólio de Ryan Santos Costa
+# White Blanc: portfólio
 
-Site pessoal em HTML, CSS e JavaScript puros, sem dependências. A fachada é desenhada em canvas: cada letra do nome é uma grade de 5 x 7 janelas. Clique em uma janela para acender ou apagar.
+Site pessoal em HTML, CSS e JavaScript puros, sem dependências. A fachada é desenhada em canvas: cada letra do nome é uma grade de janelas com 7 andares. Clique em uma janela para acender ou apagar.
 
 As demonstrações em `demos/` são cópias dos projetos:
 

@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ryan Santos Costa</title>
-<meta name="description" content="Portfólio de Ryan Santos Costa, desenvolvedor de São Paulo. Sites, bots e jogos que dá para testar na página.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23c9c9c4' d='M1 1h14v14H1z'/><path fill='%23c8281c' d='M3 3h4v4H3zM9 9h4v4H9z'/><path fill='%23334853' d='M9 3h4v4H9zM3 9h4v4H3z'/></svg>">
+<title>White Blanc</title>
+<meta name="description" content="Portfólio de White Blanc, desenvolvedor de São Paulo. Sites, bots e jogos que dá para testar na página.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23c9c9c4' d='M1 1h14v14H1z'/><path fill='%23fff' d='M3 3h4v4H3zM9 9h4v4H9z'/><path fill='%23334853' d='M9 3h4v4H9zM3 9h4v4H3z'/></svg>">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Passion+One:wght@400;700&display=swap">
 <style>
 :root {
   color-scheme: light dark;
   --papel: light-dark(#ffffff, #15181b); --tinta: light-dark(#17191b, #f2f2ee); --suave: light-dark(#54585c, #b3b7ba);
   --ceu: light-dark(#a9d3ea, #17303f); --concreto: light-dark(#cfcfca, #41454a); --sombra: light-dark(#aeaea8, #2c2f33);
-  --vidro: light-dark(#334853, #1d2327); --vermelho: #c8281c; --aceso: light-dark(#d3301f, #ff5b47); --linha: light-dark(#d4d4cf, #393d42);
+  --vidro: light-dark(#334853, #1d2327); --vermelho: #c8281c; --aceso: light-dark(#d3301f, #ff5b47); --linha: light-dark(#d4d4cf, #393d42); --letra: light-dark(#d3301f, #ffffff);
 }
 :root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
 * { box-sizing: border-box; min-width: 0; }
@@ -38,7 +38,7 @@ a { color: inherit; } button { font: inherit; cursor: pointer; }
 .topo nav { display: flex; gap: 6px 22px; flex-wrap: wrap; }
 .topo nav a { padding: 10px 0; font-weight: 600; text-underline-offset: 5px; }
 .predio { background: var(--concreto); border-top: 10px solid var(--sombra); }
-#janelas { display: block; width: 100%; aspect-ratio: 1240 / 330; cursor: pointer; }
+#janelas { display: block; width: 100%; aspect-ratio: 1240 / 290; cursor: pointer; }
 .marquise { height: 14px; background: var(--vermelho); margin-inline: -10px; }
 .terreo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 14px; padding: 0 14px; }
 .vitrine { display: grid; grid-template-rows: auto 1fr; text-decoration: none; }
@@ -48,17 +48,18 @@ a { color: inherit; } button { font: inherit; cursor: pointer; }
 .vidro svg { position: absolute; inset: auto 0 0; margin: auto; height: calc(100% - 30px); max-width: 94%; transition: transform .25s; }
 .vitrine:hover svg, .vitrine:focus-visible svg { transform: translateY(-4px) scale(1.05); }
 .vitrine:hover .placa { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 760px) { #janelas { aspect-ratio: 330 / 230; } }
 .calcada { height: 18px; background: repeating-linear-gradient(90deg, var(--sombra) 0 2px, var(--concreto) 2px 62px); }
-@media (max-width: 560px) { .rua .meio { padding-inline: 14px; } #janelas { aspect-ratio: 330 / 150; } .terreo { gap: 0 8px; padding: 0 8px; } .vidro::before { height: 24px; background-size: auto; } }
+@media (max-width: 560px) { .rua .meio { padding-inline: 14px; }  .terreo { gap: 0 8px; padding: 0 8px; } .vidro::before { height: 24px; background-size: auto; } }
 </style>
 <header class="rua">
   <div class="meio">
     <div class="topo">
-      <div><h1>Ryan Santos Costa</h1><p>Desenvolvedor em início de carreira, de São Paulo. Faço sites, bots e jogos. Entre em uma loja do térreo: dá para testar tudo aqui.</p></div>
+      <div><h1>White Blanc</h1><p>Desenvolvedor em início de carreira, de São Paulo. Faço sites, bots e jogos. Entre em uma loja do térreo: dá para testar tudo aqui.</p></div>
       <nav aria-label="Seções"><a href="#agenda">Projetos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
     </div>
     <div class="predio">
-      <canvas id="janelas" role="img" aria-label="Fachada de um prédio em que as janelas acesas formam o nome Ryan"></canvas>
+      <canvas id="janelas" role="img" aria-label="Fachada de um prédio em que as janelas acesas formam o nome White Blanc"></canvas>
       <div class="marquise"></div>
       <div class="terreo">
         <a class="vitrine" href="#agenda" style="--cor:var(--vermelho)"><span class="placa">Barbearia</span><span class="vidro"><svg viewBox="0 0 160 90" aria-hidden="true"><rect x="16" y="14" width="16" height="62" rx="8" fill="#fff"/><path d="M16 30l16-12v10L16 40zM16 50l16-12v10L16 60zM16 70l16-12v10L20 76z" fill="#d3301f"/><rect x="50" y="8" width="44" height="38" rx="3" fill="#a9d3ea"/><path d="M54 40l30-30h8L58 44z" fill="#fff" opacity=".6"/><path d="M104 26h12v32h28v10h-40z" fill="#d3301f"/><path d="M116 68h16v14h-16zM106 82h36v6h-36z" fill="#cfcfca"/><path d="M46 56h52v5H46z" fill="#cfcfca"/><path d="M60 42h6v14h-6zM74 46h10v10H74z" fill="#fff"/></svg></span></a>
@@ -133,6 +134,7 @@ a { color: inherit; } button { font: inherit; cursor: pointer; }
   </style>
   <section id="sobre"><div class="meio">
     <div class="historia"><h2>Quem mora aqui</h2>
+      <p>Meu nome é Ryan Santos Costa, e White Blanc é como assino meus projetos.</p>
       <p>Programo há 4 anos. Gosto de projeto que alguém usa de verdade: o cliente que quer marcar um corte, a pessoa com fome, o jogador atrás de um escudo.</p>
       <p>Uso inteligência artificial como apoio para programar. Os projetos desta página foram feitos com a ajuda do Claude, e todos têm testes que qualquer pessoa pode rodar.</p>
       <p>Procuro minha primeira oportunidade em tecnologia, como Jovem Aprendiz ou em projetos freelancer.</p></div>
@@ -162,21 +164,43 @@ a { color: inherit; } button { font: inherit; cursor: pointer; }
   const $ = (id) => document.getElementById(id);
   const parado = matchMedia('(prefers-reduced-motion: reduce)');
 
-  // ---------- Prédio: cada letra é um desenho de 5 x 7 janelas ----------
-  const LETRAS = { R: ['11110', '10001', '10001', '11110', '10100', '10010', '10001'], Y: ['10001', '10001', '01010', '00100', '00100', '00100', '00100'], A: ['01110', '10001', '10001', '11111', '10001', '10001', '10001'], N: ['10001', '11001', '10101', '10011', '10001', '10001', '10001'] };
-  const COLUNAS = 27, ANDARES = 9;
-  const nome = new Set();
-  [...'RYAN'].forEach((letra, i) => LETRAS[letra].forEach((linha, y) => [...linha].forEach((v, x) => { if (v === '1') nome.add(`${2 + i * 6 + x},${1 + y}`); })));
+  // ---------- Prédio: cada letra é um desenho de janelas com 7 andares ----------
+  const LETRAS = {
+    W: ['10001', '10001', '10001', '10101', '10101', '11011', '10001'], H: ['10001', '10001', '10001', '11111', '10001', '10001', '10001'], I: ['111', '010', '010', '010', '010', '010', '111'],
+    T: ['11111', '00100', '00100', '00100', '00100', '00100', '00100'], E: ['11111', '10000', '10000', '11110', '10000', '10000', '11111'], B: ['11110', '10001', '10001', '11110', '10001', '10001', '11110'],
+    L: ['10000', '10000', '10000', '10000', '10000', '10000', '11111'], A: ['01110', '10001', '10001', '11111', '10001', '10001', '10001'], N: ['10001', '11001', '10101', '10011', '10001', '10001', '10001'], C: ['01111', '10000', '10000', '10000', '10000', '10000', '01111'],
+  };
+  const PALAVRAS = ['WHITE', 'BLANC'];
+  const largura = (palavra) => [...palavra].reduce((soma, letra) => soma + LETRAS[letra][0].length + 1, -1);
   // Sorteio fixo: o prédio tem sempre as mesmas persianas.
   const sorte = (x, y, k) => { const n = Math.sin(x * 12.98 + y * 78.23 + k * 37.7) * 43758.54; return n - Math.floor(n); };
-  const janelas = [];
-  for (let y = 0; y < ANDARES; y++) for (let x = 0; x < COLUNAS; x++) janelas.push({ x, y, acesa: nome.has(`${x},${y}`), persiana: sorte(x, y, 1) < .45 ? .2 + sorte(x, y, 2) * .5 : 0, quando: sorte(x, y, 3) * 1300 });
+
+  let COLUNAS, ANDARES, janelas, empilhado = null;
+  // Em tela larga o nome fica em uma linha; no celular, uma palavra embaixo da outra.
+  function construir(empilhar) {
+    if (empilhar === empilhado) return;
+    empilhado = empilhar;
+    const larguras = PALAVRAS.map(largura);
+    COLUNAS = (empilhar ? Math.max(...larguras) : larguras[0] + 3 + larguras[1]) + 2;
+    ANDARES = empilhar ? 17 : 9;
+    const nome = new Set();
+    PALAVRAS.forEach((palavra, n) => {
+      let x = empilhar ? 1 + Math.floor((COLUNAS - 2 - larguras[n]) / 2) : 1 + n * (larguras[0] + 3);
+      const y = empilhar ? 1 + n * 8 : 1;
+      for (const letra of palavra) {
+        LETRAS[letra].forEach((linha, dy) => [...linha].forEach((v, dx) => { if (v === '1') nome.add(`${x + dx},${y + dy}`); }));
+        x += LETRAS[letra][0].length + 1;
+      }
+    });
+    janelas = [];
+    for (let y = 0; y < ANDARES; y++) for (let x = 0; x < COLUNAS; x++) janelas.push({ x, y, acesa: nome.has(`${x},${y}`), persiana: sorte(x, y, 1) < .25 ? .2 + sorte(x, y, 2) * .35 : 0, quando: sorte(x, y, 3) * 1300 });
+  }
 
   const tela = $('janelas'), g = tela.getContext('2d');
   let inicio = null, perto = null, animando = false;
   const cor = (nome) => { const p = document.createElement('i'); p.style.color = `var(${nome})`; tela.after(p); const c = getComputedStyle(p).color; p.remove(); return c; };
   let cores;
-  const lerCores = () => { cores = { vidro: cor('--vidro'), aceso: cor('--aceso'), ceu: cor('--ceu'), sombra: cor('--sombra'), concreto: cor('--concreto') }; };
+  const lerCores = () => { cores = { vidro: cor('--vidro'), aceso: cor('--letra'), ceu: cor('--ceu'), sombra: cor('--sombra'), concreto: cor('--concreto') }; };
 
   function desenhar(tempo) {
     const w = tela.width, h = tela.height, cw = w / COLUNAS, ch = h / ANDARES, mx = cw * .13, my = ch * .15;
@@ -189,8 +213,7 @@ a { color: inherit; } button { font: inherit; cursor: pointer; }
       g.fillRect(px, py, lw, lh);
       if (!ligada && j.persiana) { g.fillStyle = cores.sombra; g.fillRect(px, py, lw, lh * j.persiana); }
       if (!ligada && perto && Math.hypot(perto.x - (j.x + .5), (perto.y - (j.y + .5)) * .8) < 1.7) { g.fillStyle = cores.ceu; g.fillRect(px, py, lw, lh); }
-      g.fillStyle = cores.concreto; // caixilho no meio da janela
-      g.fillRect(px + lw / 2 - Math.max(.5, lw * .025), py, Math.max(1, lw * .05), lh);
+      if (lw > 24) { g.fillStyle = cores.concreto; g.fillRect(px + lw / 2 - lw * .025, py, lw * .05, lh); } // caixilho, quando a janela é grande
     }
   }
   function quadro(agora) {
@@ -203,6 +226,7 @@ a { color: inherit; } button { font: inherit; cursor: pointer; }
   const medir = new ResizeObserver(() => {
     const dpr = Math.min(devicePixelRatio || 1, 2);
     tela.width = Math.round(tela.clientWidth * dpr); tela.height = Math.round(tela.clientHeight * dpr);
+    construir(tela.clientWidth < 700);
     lerCores();
     if (inicio === null && !animando) { animando = true; requestAnimationFrame(quadro); } else redesenhar();
   });
